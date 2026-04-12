@@ -1,0 +1,12 @@
+{$DOMAIN} {
+    tls {$ACME_EMAIL}
+
+    # Frontend — serve from nginx container
+    reverse_proxy frontend:80
+
+    # Backend — strip /api prefix before forwarding
+    handle /api/* {
+        uri strip_prefix /api
+        reverse_proxy backend:8080
+    }
+}
