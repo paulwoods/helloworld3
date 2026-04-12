@@ -10,7 +10,7 @@
     </parent>
     <groupId>com.mrpaulwoods.helloworld3</groupId>
     <artifactId>backend</artifactId>
-    <version>0.0.5</version>
+    <version>0.0.6</version>
     <name>backend</name>
     <description>backend</description>
     <url/>
