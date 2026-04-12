@@ -1,4 +1,10 @@
-mrpaulwoods.com {
+{
+    email mr.paul.woods@gmail.com
+}
+
+helloworld3.mrpaulwoods.com {
+
+    log
 
     # Frontend — serve from nginx container
     reverse_proxy frontend:80
