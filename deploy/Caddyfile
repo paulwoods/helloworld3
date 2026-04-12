@@ -1,5 +1,4 @@
-{$DOMAIN} {
-    tls {$ACME_EMAIL}
+mrpaulwoods.com {
 
     # Frontend — serve from nginx container
     reverse_proxy frontend:80
